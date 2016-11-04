@@ -1,3 +1,7 @@
+This document describes coding in terms of setting up and running experiments, tools to help with statistical analyses and plotting, and simplifying code deployments.
+
+
+
 ## Running Experiments
 
         tldr; put all the raw data into a database
@@ -62,6 +66,47 @@ There are simple steps to better understand what's going on.  These are also the
    1. use what you learned in your system
 1. Go to step 1
 
+
+
+
+# Deployments
+
+You'll likely setup many application/server deployments as part of research.  Automate your deployment
+
+SSH
+
+* google for "passwordless ssh"
+* http://www.linuxproblem.org/art_9.html
+
+Fabric
+
+* create a `fabfile.py` in your project directory
+
+        from fabric.api import run, env, local
+
+        env.hosts = ['clic.cs.columbia.edu']
+
+        def taskA():
+            run('ls')    # runs on your env.hosts machines
+
+        def taskB():
+            local('ls')  # runs on your local machine
+
+* Type the following in the same directory as `fabfile.py` to list the commands
+
+        fab -l
+
+* documentation
+  * http://www.fabfile.org/
+  * http://docs.fabfile.org/en/1.11/tutorial.html
+  * http://docs.fabfile.org/en/1.11/usage/execution.html#execution-strategy
+
+
+## Releasing Code
+
+Releasing working code is a very good idea.  If you are writing a python application, make it `pip` installable.  The following repo provides a skeleton and simple example code for structuring a python package so it can be uploaded to pypi.
+
+* [https://github.com/cudbg/pipexample](https://github.com/cudbg/pipexample)
 
 
 
