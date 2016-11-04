@@ -12,8 +12,10 @@ Managing your papers
           src/
             allmycode/
 
-* See [/docs/example16](./docs/example16)
-* David Blei's lab: https://github.com/blei-lab/publications
+* See [/docs/example16](./docs/example16) for an example folder structure and latex template
+* David Blei's lab manages their publications in a single repository: https://github.com/blei-lab/publications
+
+
 
 ## Writing papers
 
@@ -26,6 +28,14 @@ It also helps to see how other papers evolve.  I've built a tool called `latexsn
 Responding to reviewer comments
 
 * [A sarcastic guide](http://errantscience.com/blog/2016/10/19/how-to-reply-to-reviewers-a-terrible-guide-that-no-one-should-follow/)
+
+### Collaborative Writing
+
+I find the following writing process useful when working writing with others.  This also assumes that the paper is not written last minute :)
+
+* For the first several drafts, use google docs/[quip](http://www.quip.com)/[paper](paper.dropbox.com) or any other collaborative writing tool.  During this process, the goal is to agree on the sequence of arguments and desired figures to have in the paper.  I don't care as much about technical notation.
+* Once the structure is agreed upon, ship the text into latex and edit there.
+* Some collaborators like using [ShareLatex](https://www.sharelatex.com?r=1d246a87&rm=d&rs=b) or [Overleaf](https://www.overleaf.com/signup?ref=84b9dc1f287a).  I don't have a personal preference, so I go with whatever my collaborators want.
 
 ## Reviewing Papers
 
