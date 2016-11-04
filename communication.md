@@ -9,3 +9,12 @@ It is important to create and maintain a website of your project -- this is the 
 * Create repo called `yourproject.github.io` in your organization.  
 * Copy over and edit the [example website scaffolding](./src/website_scaffold/) where all you need to do is edit markdown documents and run a build script to create your site pages
 * See [github's pages instructions](https://pages.github.com/) for more details
+
+
+## Talks
+
+TBD
+
+## Marketing
+
+TBD
